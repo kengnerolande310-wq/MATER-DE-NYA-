@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madame Cécile Beauté | Parfumerie & Perruques à Douala</title>
+<meta name="description" content="Vente de laits éclaircissants, savons gommants et perruques brésiliennes de qualité à Douala. Expertise de plus de 10 ans.">
+<meta name="keywords" content="Parfumerie Douala, Lait éclaircissant Cameroun, Perruques Brésiliennes Douala, Mama Cécile">
+
+<meta property="og:title" content="Mama Cécile Beauté - L'éclat de votre teint">
+<meta property="og:image" content="ton-image-de-montage.jpg">
+    <link rel="stylesheet" href="parfumerie .css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">MADAME <span>CÉCILE</span></div>
+            <ul class="nav-links">
+                <li><a href="# Accueil" class="active">Accueil</a></li>
+                <li><a href="#parfumerie">Parfumerie</a></li>
+                <li><a href="#perruques">Perruques</a></li>
+                <li><a href="#a-propos">À Propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="Accueil" class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>L'élégance <br><span>à votre portée</span></h1>
+                <p>Découvrez une collection exclusive de fragrances raffinées , Lait Francais reparateur et eclaicissant et des perruques haute couture pour sublimer votre beauté naturelle.</p>
+                <div class="hero-btns">
+                    <!-- <a href="#" class="btn-primary">Nos Parfums</a>
+                    <a href="#" class="btn-secondary">Nos Perruques</a> -->
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- <img src="ton-image-generee.png" alt="Beauté et Parfumerie Mama Cécile"> -->
+            </div>
+        </div>
+    </section>
+
+    <div class="whatsapp-float">
+        <a href="https://wa.me/2376XXXXXXXX" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Contact WhatsApp">
+        </a>
+    </div>
+
+        
+        <!-- onglet parfumerie -->
+
+
+       <section id="parfumerie" class="parfumerie-section">
+    <div class="section-title">
+        <h2>Éclat & <span>Soins du Corps</span></h2>
+        <p>Cliquez sur les catégories pour filtrer nos produits.</p>
+    </div>
+
+    <div class="filters">
+        <button class="filter-btn active" onclick="filtrerProduits('tout')">Tout</button>
+        <button class="filter-btn" onclick="filtrerProduits('lait')">Laits Éclaircissants</button>
+        <button class="filter-btn" onclick="filtrerProduits('savon')">Savons Gommant</button>
+        <!-- <button class="filter-btn" onclick="filtrerProduits('hydratation')">Hydratation Intense</button> -->
+    </div>
+
+    <div class="product-grid" id="grille-produits">
+        
+        <div class="product-card produit-item" data-category="lait">
+            <div class="product-badge">Best-Seller</div>
+            <div class="product-img-container">
+                <img src="l.jpeg" alt="Lait de toilette éclat">
+            </div>
+            <div class="product-info">
+                <h3>Lait Teint Divin</h3>
+                <p>Unifie le teint et hydrate en profondeur. Formule riche en vitamine E.</p>
+                <div class="product-footer">
+                    <span class="price">12 500 CFA</span>
+                    <a href="https://wa.me/2376XXXXXXXX?text=Je+souhaite+commander+le+Lait+Teint+Divin" class="buy-btn">Commander</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card produit-item" data-category="savon">
+            <div class="product-img-container">
+                <img src="s.jpeg" alt="Savon gommant">
+            </div>
+            <div class="product-info">
+                <h3>Savon Clarifiant</h3>
+                <p>Élimine les impuretés et redonne de la luminosité à la peau.</p>
+                <div class="product-footer">
+                    <span class="price">4 500 CFA</span>
+                    <a href="https://wa.me/2376XXXXXXXX?text=Je+souhaite+commander+le+Savon+Noir" class="buy-btn">Commander</a>
+                </div>
+            </div>
+        </div>
+
+        </div>
+</section>
+
+
+     <!-- onglet perruques -->
+
+
+
+     <section id="perruques" class="perruques-section">
+    <div class="section-title">
+        <h2>Nos <span>Perruques</span> de Qualité</h2>
+        <p>Sublimez votre visage avec nos mèches naturelles, brésiliennes et péruviennes.</p>
+    </div>
+
+    <div class="perruques-grid">
+        <div class="wig-card">
+            <div class="wig-image">
+                <img src="lace.jpeg" alt="Perruque lisse humaine">
+                <span class="wig-tag">Mèche Humaine</span>
+            </div>
+            <div class="wig-details">
+                <h3>Lace Frontal Lisse</h3>
+                <p>Texture soyeuse, 22 pouces, 100% naturelle.</p>
+                <div class="wig-meta">
+                    <span class="price">120 000 CFA</span>
+                    <a href="https://wa.me/2376XXXXXXXX?text=Je+suis+intéressée+par+la+Lace+Frontal+Lisse" class="wa-btn-small">Dispo</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="wig-card">
+            <div class="wig-image">
+                <img src="bou.jpeg" alt="Perruque bouclée">
+                <span class="wig-tag">Curly</span>
+            </div>
+            <div class="wig-details">
+                <h3>Deep Wave Premium</h3>
+                <p>Boucles rebondies, entretien facile, haute densité.</p>
+                <div class="wig-meta">
+                    <span class="price">145 000 CFA</span>
+                    <a href="https://wa.me/237 6 87 60 24 95?text=Je+veux+commander+la+Deep+Wave+Premium" class="wa-btn-small">Dispo</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="wig-card">
+            <div class="wig-image">
+                <img src="brs.jpeg" alt="bresiliene">
+                <span class="wig-tag">Service</span>
+            </div>
+            <div class="wig-details">
+                <h3>Bresilienne (Volume etouffant)</h3>
+                <p>Regard intense et naturel, tenue 3 à 4 semaines.</p>
+                <div class="wig-meta">
+                    <span class="price">15 000 CFA</span>
+                    <a href="https://wa.me/2376XXXXXXXX?text=Je+veux+prendre+rendez-vous+pour+une+pose+de+cils" class="wa-btn-small">Dispo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+                <!-- A PROPOS -->
+
+
+                <section id="a-propos" class="about-section">
+    <div class="about-container">
+        <div class="about-image">
+            <img src="mama-cecile-showroom.jpg" alt="Showroom Mama Cécile Douala">
+            <div class="experience-badge">
+                <span class="number">10+</span>
+                <span class="text">Ans d'expertise</span>
+            </div>
+        </div>
+
+        <div class="about-content">
+            <div class="section-title" style="text-align: left;">
+                <h2>L'univers de <span>Mama Cécile</span></h2>
+            </div>
+            <p class="lead">Bienvenue dans votre temple de la beauté à Douala.</p>
+            <p>Depuis plus de 10 ans, nous accompagnons les femmes camerounaises dans leur quête d'élégance. Ce qui a commencé par une passion pour les senteurs et les soins de la peau est devenu une référence pour celles qui exigent la qualité.</p>
+            
+            <div class="about-features">
+                <div class="feature">
+                    <i class="icon">✨</i>
+                    <div>
+                        <h4>Produits Authentiques</h4>
+                        <p>Pas de contrefaçons, uniquement des gammes testées et approuvées.</p>
+                    </div>
+                </div>
+                <div class="feature">
+                    <i class="icon">💇‍♀️</i>
+                    <div>
+                        <h4>Expertise Capillaire</h4>
+                        <p>Des perruques sélectionnées pour leur durabilité et leur naturel.</p>
+                    </div>
+                </div>
+            </div>
+
+            <a href="https://wa.me/237 6 87 60 24 95" class="btn-primary">Discuter avec nous</a>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+                <!-- Contact -->
+
+                <section id="contact" class="contact-section">
+    <div class="section-title">
+        <h2>Contactez <span>Mama Cécile</span></h2>
+        <p>Une question ? Un conseil ? Nous vous répondons avec plaisir.</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="info-item">
+                <i class="icon">📍</i>
+                <div>
+                    <h4>Notre Boutique</h4>
+                    <p>Douala, Cameroun (Précisement au marche de la GARE DE NEW BELL)</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="icon">📞</i>
+                <div>
+                    <h4>Téléphone & WhatsApp</h4>
+                    <p>+237 6 87 60 24 95</p>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="icon">⏰</i>
+                <div>
+                    <h4>Horaires d'ouverture</h4>
+                    <p>Lundi - Samedi : 08h00 - 18h00</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-cta">
+            <h3>Prête à sublimer votre beauté ?</h3>
+            <p>Cliquez sur le bouton ci-dessous pour nous envoyer un message direct sur WhatsApp. C'est le moyen le plus rapide pour commander !</p>
+            <a href="https://wa.me/237687602495" class="btn-whatsapp-large">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+                Discuter maintenant
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Mama Cécile Beauté. Développé par [INGENIEUR SOP TAMBIA].</p>
+</footer>
+            
+    <script src="parfumerie.js"></script>
+</body>
+</html>
